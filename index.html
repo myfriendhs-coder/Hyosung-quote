@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>효성 3대 회장 어록</title>
+<style>
+  :root{
+    --bg:#F3EDE1;
+    --card:#FCF8EF;
+    --card-2:#F7F1E4;
+    --text:#1B2334;
+    --sub:#6E6454;
+    --navy:#14284B;
+    --navy-2:#22406E;
+    --gold:#A47E33;
+    --gold-2:#C1A063;
+    --line:rgba(20,40,75,.13);
+    --line-strong:rgba(20,40,75,.26);
+    --band:#14284B;
+    --band-text:#F5EFE3;
+    --band-sub:#B9C4D8;
+    --shadow:0 1px 0 rgba(255,255,255,.65) inset, 0 14px 30px -24px rgba(20,40,75,.65);
+    --toast:#14284B;
+    --toast-text:#F7F1E4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0E131A;
+      --card:#161D27;
+      --card-2:#1B232F;
+      --text:#EEE7D9;
+      --sub:#A79D8B;
+      --navy:#9FB7DE;
+      --navy-2:#BDCEE9;
+      --gold:#C9A96A;
+      --gold-2:#D9BC85;
+      --line:rgba(238,231,217,.13);
+      --line-strong:rgba(238,231,217,.3);
+      --band:#0A0F16;
+      --band-text:#F0E8D8;
+      --band-sub:#8E99AC;
+      --shadow:0 1px 0 rgba(255,255,255,.04) inset, 0 16px 34px -26px #000;
+      --toast:#E9E0CE;
+      --toast-text:#141A22;
+    }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    font-size:15px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  /* 종이 질감 */
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:0;
+    opacity:.5;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='140' height='140' filter='url(%23n)' opacity='0.055'/></svg>");
+  }
+  .mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;font-variant-numeric:tabular-nums}
+  header.band{
+    position:relative;
+    z-index:1;
+    background:var(--band);
+    color:var(--band-text);
+    padding:calc(26px + env(safe-area-inset-top)) 22px 24px;
+    text-align:center;
+    border-bottom:2px solid var(--gold-2);
+  }
+  header.band::after{
+    content:"";
+    position:absolute;left:14px;right:14px;bottom:-6px;height:1px;
+    background:linear-gradient(90deg,transparent,var(--gold-2),transparent);
+    opacity:.5;
+  }
+  .seal{width:54px;height:54px;display:block;margin:0 auto 12px;color:var(--gold-2)}
+  .eyebrow{
+    margin:0 0 8px;font-size:9.5px;letter-spacing:.32em;
+    color:var(--band-sub);text-transform:uppercase;font-weight:600;
+  }
+  h1{
+    font-family:Hahmlet,serif;font-weight:600;
+    font-size:26px;line-height:1.35;margin:0;letter-spacing:.01em;
+  }
+  .band-sub{
+    margin:10px 0 0;font-size:11.5px;letter-spacing:.06em;color:var(--band-sub);
+  }
+  .band-sub b{font-weight:500;color:var(--gold-2)}
+  main{
+    position:relative;z-index:1;
+    max-width:1040px;margin:0 auto;
+    padding:20px 16px calc(84px + env(safe-area-inset-bottom));
+  }
+  @media(min-width:760px){
+    main{padding:28px 26px calc(92px + env(safe-area-inset-bottom))}
+    h1{font-size:30px}
+  }
+
+  /* ===== 스포트라이트 ===== */
+  .spot{
+    position:relative;
+    border:1px solid var(--line-strong);
+    background:linear-gradient(160deg,var(--card) 0%,var(--card-2) 100%);
+    border-radius:3px;
+    padding:20px 20px 16px;
+    box-shadow:var(--shadow);
+    overflow:hidden;
+  }
+  .spot::before{
+    content:"";
+    position:absolute;left:0;top:0;bottom:0;width:3px;
+    background:linear-gradient(180deg,var(--gold-2),var(--navy));
+  }
+  .spot-head{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;
+  }
+  .spot-label{
+    font-size:9.5px;letter-spacing:.24em;font-weight:700;color:var(--gold);
+    text-transform:uppercase;
+  }
+  .spot-index{font-size:10.5px;color:var(--sub);letter-spacing:.06em}
+  .spot-quote{
+    font-family:Hahmlet,serif;
+    font-size:18px;line-height:1.92;letter-spacing:-.003em;
+    margin:0 0 14px;color:var(--text);
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  .spot-quote::before{content:"“";color:var(--gold-2);margin-right:2px}
+  .spot-quote::after{content:"”";color:var(--gold-2);margin-left:2px}
+  .spot-meta{
+    display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    font-size:11.5px;color:var(--sub);
+    padding-top:12px;border-top:1px solid var(--line);
+  }
+  .spot-meta .who{font-weight:600;color:var(--navy);font-size:12px}
+  .spot-actions{display:flex;gap:8px;margin-top:14px}
+  .spot-actions button{flex:1}
+
+  /* ===== 공용 버튼 ===== */
+  button{
+    font-family:inherit;font-size:12.5px;font-weight:500;color:var(--text);
+    background:transparent;border:1px solid var(--line-strong);
+    border-radius:2px;padding:9px 12px;cursor:pointer;
+    transition:background .15s ease,color .15s ease,border-color .15s ease;
+  }
+  button:active{transform:translateY(.5px)}
+  .primary{
+    background:var(--navy);color:var(--card);border-color:var(--navy);
+    font-weight:600;letter-spacing:.02em;
+  }
+  @media (prefers-color-scheme: dark){
+    .primary{background:var(--gold-2);color:#12181F;border-color:var(--gold-2)}
+  }
+
+  /* ===== 검색 ===== */
+  .search-wrap{position:relative;margin:18px 0 12px}
+  .search-wrap svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--sub);opacity:.8}
+  #q{
+    width:100%;padding:11px 12px 11px 34px;
+    font-family:inherit;font-size:13.5px;color:var(--text);
+    background:var(--card);border:1px solid var(--line);border-radius:2px;
+    -webkit-appearance:none;
+  }
+  #q::placeholder{color:var(--sub);opacity:.75}
+  #q:focus{outline:none;border-color:var(--gold-2);box-shadow:0 0 0 2px rgba(193,160,99,.15)}
+
+  /* ===== 필터 ===== */
+  .filters{min-width:0}
+  .person-tabs{
+    display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  }
+  .person-tabs::-webkit-scrollbar{display:none}
+  .person-tabs button{
+    flex:0 0 auto;border-radius:999px;padding:7px 13px;font-size:12px;
+    border-color:var(--line);color:var(--sub);white-space:nowrap;
+  }
+  .person-tabs button .cnt{font-size:10px;opacity:.65;margin-left:4px}
+  .person-tabs button[aria-pressed="true"]{
+    background:var(--navy);border-color:var(--navy);color:var(--card);font-weight:600;
+  }
+  @media (prefers-color-scheme: dark){
+    .person-tabs button[aria-pressed="true"]{background:var(--gold-2);border-color:var(--gold-2);color:#12181F}
+  }
+  .topic-chips{
+    display:flex;gap:6px;overflow-x:auto;margin-top:8px;padding-bottom:2px;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  }
+  .topic-chips::-webkit-scrollbar{display:none}
+  .topic-chips button{
+    flex:0 0 auto;border:1px solid transparent;background:var(--card);
+    color:var(--sub);border-radius:2px;padding:5px 10px;font-size:11px;white-space:nowrap;
+  }
+  .topic-chips button[aria-pressed="true"]{
+    border-color:var(--gold-2);color:var(--gold);font-weight:600;background:transparent;
+  }
+  .tally{
+    display:flex;align-items:baseline;justify-content:space-between;gap:10px;
+    margin:16px 2px 10px;font-size:11px;color:var(--sub);letter-spacing:.02em;
+  }
+  .tally b{color:var(--navy);font-weight:600}
+
+  /* ===== 어록 카드 ===== */
+  .group-head{
+    display:flex;align-items:baseline;gap:8px;
+    margin:26px 2px 10px;padding-bottom:7px;border-bottom:1px solid var(--line);
+  }
+  .group-head:first-child{margin-top:4px}
+  .group-head .gh-name{font-family:Hahmlet,serif;font-size:15px;font-weight:600;color:var(--text)}
+  .group-head .gh-info{font-size:10.5px;color:var(--sub);letter-spacing:.04em}
+  .group-head .gh-rule{flex:1;height:1px;background:var(--line);opacity:.6}
+
+  #list{display:grid;grid-template-columns:1fr;gap:12px;min-width:0}
+  @media(min-width:760px){
+    #list{grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+    #list .group-head{grid-column:1/-1}
+  }
+  .card{
+    position:relative;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:2px;
+    padding:15px 15px 12px;
+    box-shadow:var(--shadow);
+    min-width:0;
+    transition:border-color .2s ease, box-shadow .2s ease;
+  }
+  .card.flash{border-color:var(--gold-2);box-shadow:0 0 0 2px rgba(193,160,99,.28)}
+  .card-top{display:flex;align-items:center;gap:7px;margin-bottom:11px;min-width:0}
+  .num{font-size:10.5px;color:var(--sub);letter-spacing:.08em;flex:0 0 auto}
+  .badge{
+    display:inline-flex;align-items:center;gap:4px;
+    border:1px solid var(--line-strong);border-radius:2px;
+    padding:2px 6px;font-size:10px;font-weight:600;color:var(--navy);
+    letter-spacing:.02em;white-space:nowrap;flex:0 0 auto;
+  }
+  .badge i{font-style:normal;font-weight:400;color:var(--sub);font-size:9.5px}
+  .tag-min{
+    font-size:9.5px;color:var(--gold);letter-spacing:.02em;
+    border-bottom:1px solid rgba(196,160,99,.45);padding-bottom:1px;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;
+  }
+  .own-mark{flex:0 0 auto}
+  .card-top .spacer{flex:1 1 auto;min-width:0}
+  .star{
+    flex:0 0 auto;border:none;background:transparent;padding:3px 2px;
+    font-size:15px;line-height:1;color:var(--sub);opacity:.5;cursor:pointer;
+    transition:color .15s ease, opacity .15s ease, transform .15s ease;
+  }
+  .star[aria-pressed="true"]{color:var(--gold-2);opacity:1;transform:scale(1.08)}
+  blockquote{
+    margin:0 0 12px;
+    font-family:Hahmlet,serif;
+    font-size:15.5px;line-height:1.95;
+    color:var(--text);letter-spacing:-.002em;
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  @media(min-width:760px){ blockquote{font-size:16px} }
+  .src-line{
+    margin:0 0 10px;font-size:10.5px;color:var(--sub);
+    line-height:1.55;letter-spacing:.01em;
+    overflow-wrap:anywhere;
+  }
+  .src-line .yr{color:var(--navy);font-weight:600;margin-right:5px}
+  .card-actions{
+    display:flex;align-items:center;gap:6px;
+    border-top:1px solid var(--line);padding-top:9px;
+  }
+  .card-actions button{
+    border:none;background:transparent;padding:4px 6px;font-size:11px;
+    color:var(--sub);letter-spacing:.02em;
+  }
+  .card-actions button:hover{color:var(--navy)}
+  .card-actions .grow{flex:1}
+  .card-actions .del{color:#A6553F}
+  @media (prefers-color-scheme: dark){ .card-actions .del{color:#D08A76} }
+  .ctx{
+    margin:0 0 10px;padding:11px 12px;
+    background:var(--card-2);
+    border-left:2px solid var(--gold-2);
+    font-size:11.5px;line-height:1.75;color:var(--sub);
+    overflow-wrap:anywhere;
+  }
+  .ctx p{margin:0}
+  .ctx p + p{margin-top:7px;font-size:10.5px;color:var(--sub);opacity:.9}
+  .ctx .srcfull{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:-.01em}
+  .own-mark{
+    display:inline-block;font-size:9px;letter-spacing:.06em;color:var(--gold-2);
+    border:1px dashed rgba(193,160,99,.6);border-radius:2px;padding:0 4px;margin-left:5px;
+    vertical-align:1px;
+  }
+  .confirm-row{
+    display:flex;align-items:center;gap:6px;
+    border-top:1px solid var(--line);padding-top:9px;font-size:11px;color:var(--sub);
+  }
+  .confirm-row .msg{flex:1}
+  .confirm-row button{font-size:11px;padding:4px 8px;border:1px solid var(--line-strong);border-radius:2px}
+  .confirm-row .yes{background:#A6553F;border-color:#A6553F;color:#fff;font-weight:600}
+
+  .empty{
+    grid-column:1/-1;
+    text-align:center;padding:38px 20px;border:1px dashed var(--line-strong);
+    border-radius:2px;color:var(--sub);font-size:12.5px;line-height:1.8;
+  }
+  .empty .big{font-family:Hahmlet,serif;font-size:15px;display:block;margin-bottom:6px;color:var(--text)}
+
+  /* ===== 추가 폼 ===== */
+  .form-card{
+    background:var(--card);border:1px solid var(--line);border-radius:2px;
+    padding:20px 18px 18px;box-shadow:var(--shadow);
+    max-width:640px;margin:0 auto;
+  }
+  .form-card h2{
+    font-family:Hahmlet,serif;font-size:19px;margin:0 0 6px;font-weight:600;
+  }
+  .form-hint{margin:0 0 20px;font-size:11.5px;color:var(--sub);line-height:1.7}
+  .field{margin-bottom:18px}
+  .field > label{
+    display:block;font-size:10px;font-weight:700;letter-spacing:.16em;
+    color:var(--gold);margin-bottom:8px;text-transform:uppercase;
+  }
+  .field > label .opt{font-weight:400;letter-spacing:0;color:var(--sub);text-transform:none;font-size:10px}
+  .pill-row{display:flex;gap:6px;flex-wrap:wrap}
+  .pill-row button{
+    border-radius:2px;padding:8px 11px;font-size:12px;border-color:var(--line);
+    color:var(--sub);display:flex;flex-direction:column;align-items:flex-start;gap:1px;
+    line-height:1.3;
+  }
+  .pill-row button small{font-size:9px;opacity:.7;letter-spacing:.02em}
+  .pill-row button[aria-pressed="true"]{
+    border-color:var(--navy);color:var(--navy);font-weight:600;
+    background:rgba(20,40,75,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    .pill-row button[aria-pressed="true"]{border-color:var(--gold-2);color:var(--gold-2);background:rgba(201,169,106,.1)}
+  }
+  .tag-row{display:flex;gap:6px;flex-wrap:wrap}
+  .tag-row button{border-radius:999px;padding:5px 11px;font-size:11px;border-color:var(--line);color:var(--sub)}
+  .tag-row button[aria-pressed="true"]{border-color:var(--gold-2);color:var(--gold);font-weight:600}
+  textarea#fText{
+    width:100%;min-height:112px;resize:vertical;
+    font-family:Hahmlet,serif;font-size:15px;line-height:1.85;color:var(--text);
+    background:var(--card-2);border:1px solid var(--line);border-radius:2px;
+    padding:12px;-webkit-appearance:none;
+  }
+  input#fMeta{
+    width:100%;font-family:inherit;font-size:13px;color:var(--text);
+    background:var(--card-2);border:1px solid var(--line);border-radius:2px;
+    padding:10px 12px;-webkit-appearance:none;
+  }
+  textarea#fText:focus, input#fMeta:focus{outline:none;border-color:var(--gold-2)}
+  textarea#fText::placeholder, input#fMeta::placeholder{color:var(--sub);opacity:.7;font-family:inherit;font-size:12.5px}
+  .err{display:none;margin-top:6px;font-size:11px;color:#A6553F}
+  @media (prefers-color-scheme: dark){ .err{color:#D08A76} }
+  .field.bad .err{display:block}
+  .field.bad textarea, .field.bad input{border-color:#A6553F}
+  .form-foot{
+    display:flex;gap:8px;align-items:center;
+    border-top:1px solid var(--line);padding-top:16px;margin-top:4px;
+  }
+  .form-foot .primary{flex:1;padding:12px}
+
+  /* ===== 하단 탭 ===== */
+  nav.tabbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:5;
+    display:grid;grid-template-columns:repeat(3,1fr);
+    background:var(--card);
+    border-top:1px solid var(--line-strong);
+    padding:6px 8px calc(6px + env(safe-area-inset-bottom));
+  }
+  nav.tabbar button{
+    border:none;background:transparent;padding:8px 4px 6px;
+    display:flex;flex-direction:column;align-items:center;gap:3px;
+    font-size:10px;letter-spacing:.04em;color:var(--sub);font-weight:500;
+  }
+  nav.tabbar button svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.4}
+  nav.tabbar button[aria-current="true"]{color:var(--navy);font-weight:700}
+  @media (prefers-color-scheme: dark){ nav.tabbar button[aria-current="true"]{color:var(--gold-2)} }
+  nav.tabbar button .plus-star{font-size:19px;line-height:1;font-weight:400}
+
+  /* ===== 토스트 ===== */
+  #toast{
+    position:fixed;left:50%;transform:translate(-50%,14px);
+    bottom:calc(78px + env(safe-area-inset-bottom));
+    background:var(--toast);color:var(--toast-text);
+    font-size:12px;letter-spacing:.02em;
+    padding:10px 16px;border-radius:2px;
+    opacity:0;pointer-events:none;transition:opacity .22s ease, transform .22s ease;
+    z-index:30;max-width:78vw;text-align:center;
+    box-shadow:0 10px 26px -16px rgba(0,0,0,.6);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  [hidden]{display:none !important}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+  /* ===== 복사 시트 (클립보드가 막힌 화면용) ===== */
+  #copySheet{
+    position:fixed;inset:0;z-index:20;
+    background:rgba(8,12,18,.5);
+    display:flex;align-items:flex-end;
+    -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+  }
+  #copySheet .sheet{
+    width:100%;max-height:82vh;max-width:1040px;margin:0 auto;
+    background:var(--card);color:var(--text);
+    border-top:2px solid var(--gold-2);
+    border-radius:8px 8px 0 0;
+    padding:16px 16px calc(16px + env(safe-area-inset-bottom));
+    display:flex;flex-direction:column;gap:12px;
+  }
+  #copySheet .sheet-head{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    font-size:10px;letter-spacing:.2em;font-weight:700;color:var(--gold);text-transform:uppercase;
+  }
+  #copySheet .sheet-head button{border:none;background:transparent;color:var(--sub);font-size:12px;padding:4px 2px}
+  #copyArea{
+    font-family:Hahmlet,serif;
+    font-size:15.5px;line-height:1.9;
+    white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;
+    background:var(--card-2);border-left:2px solid var(--gold-2);
+    padding:14px 14px;max-height:46vh;overflow:auto;
+    -webkit-user-select:text;user-select:text;cursor:text;
+  }
+  #copySheet .sheet-note{margin:0;font-size:11px;line-height:1.6;color:var(--sub)}
+</style>
+</head>
+<body>
+
+<header class="band">
+  <svg class="seal" viewBox="0 0 64 64" aria-hidden="true">
+    <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    <circle cx="32" cy="32" r="25.5" fill="none" stroke="currentColor" stroke-width="0.7" opacity=".55"/>
+    <text x="32" y="30" text-anchor="middle" font-size="14.5" fill="currentColor" font-family="Hahmlet,serif">曉</text>
+    <text x="32" y="47" text-anchor="middle" font-size="14.5" fill="currentColor" font-family="Hahmlet,serif">星</text>
+  </svg>
+  <p class="eyebrow">Hyosung · Three Chairmen</p>
+  <h1>효성 3대 회장 어록</h1>
+  <p class="band-sub">만우 <b>조홍제</b> · <b>조석래</b> · <b>조현준</b> — 1962년부터 이어온 말</p>
+</header>
+
+<main>
+  <!-- 아카이브 / 즐겨찾기 -->
+  <section id="view-list">
+    <div class="spot" id="spot">
+      <div class="spot-head">
+        <span class="spot-label">오늘의 한마디</span>
+        <span class="spot-index mono" id="spotIndex">01 / 24</span>
+      </div>
+      <p class="spot-quote" id="spotQuote"></p>
+      <div class="spot-meta">
+        <span class="who" id="spotWho"></span>
+        <span class="mono" id="spotYear"></span>
+        <span class="tag-min" id="spotTopic"></span>
+      </div>
+      <div class="spot-actions">
+        <button id="spotNext" type="button">다른 어록 보기</button>
+        <button id="spotCopy" type="button">복사하기</button>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="키워드로 찾기 — 기술, 고객, 도전, 사람…">
+    </div>
+
+    <div class="filters">
+      <div class="person-tabs" id="personTabs" role="group" aria-label="인물 필터"></div>
+      <div class="topic-chips" id="topicChips" role="group" aria-label="주제 필터"></div>
+    </div>
+
+    <div class="tally">
+      <span id="tallyLeft"></span>
+      <span id="tallyRight" class="mono"></span>
+    </div>
+
+    <div id="list"></div>
+  </section>
+
+  <!-- 직접 추가 -->
+  <section id="view-add" hidden>
+    <div class="form-card">
+      <h2>어록 직접 추가</h2>
+      <p class="form-hint">현장에서 들었거나 자료에서 찾은 말을 이 아카이브에 남겨두세요. 저장한 어록은 목록·검색·즐겨찾기에서 똑같이 쓰입니다.</p>
+
+      <div class="field" id="fieldPerson">
+        <label>회장님</label>
+        <div class="pill-row" id="fPerson" role="group" aria-label="회장님 선택">
+          <button type="button" data-person="조홍제" aria-pressed="false">조홍제<small>창업회장 · 晩愚</small></button>
+          <button type="button" data-person="조석래" aria-pressed="false">조석래<small>명예회장 · 2대</small></button>
+          <button type="button" data-person="조현준" aria-pressed="false">조현준<small>회장 · 3대</small></button>
+        </div>
+        <p class="err">회장님을 골라주세요.</p>
+      </div>
+
+      <div class="field" id="fieldText">
+        <label>어록 원문</label>
+        <textarea id="fText" placeholder="따옴표 없이 원문만 적어주세요."></textarea>
+        <p class="err">어록 원문을 적어주세요.</p>
+      </div>
+
+      <div class="field">
+        <label>주제 태그</label>
+        <div class="tag-row" id="fTopic" role="group" aria-label="주제 태그 선택"></div>
+      </div>
+
+      <div class="field">
+        <label>출처 · 연도 / 메모 <span class="opt">(선택)</span></label>
+        <input id="fMeta" type="text" placeholder="예: 2026 시무식 현장">
+      </div>
+
+      <div class="form-foot">
+        <button type="button" class="primary" id="fSave">아카이브에 저장</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<nav class="tabbar" aria-label="화면">
+  <button type="button" id="tabArchive" aria-current="true">
+    <svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>
+    아카이브
+  </button>
+  <button type="button" id="tabFav">
+    <svg viewBox="0 0 24 24"><path d="M12 4.5l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 10.2l5.4-.8z"/></svg>
+    즐겨찾기
+  </button>
+  <button type="button" id="tabAdd">
+    <span class="plus-star" aria-hidden="true">＋</span>
+    직접 추가
+  </button>
+</nav>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div id="copySheet" hidden>
+  <div class="sheet">
+    <div class="sheet-head">
+      <span>Copy the passage</span>
+      <button type="button" id="copyClose">닫기</button>
+    </div>
+    <div id="copyArea"></div>
+    <p class="sheet-note">문장을 길게 눌러 ‘복사’를 누르면 됩니다. 아래 버튼을 누르면 전체가 선택됩니다.</p>
+    <button type="button" class="primary" id="copySelectAll">전체 선택</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 인물 ---------- */
+  var PEOPLE = {
+    "조홍제": { name:"조홍제", title:"창업회장", hanja:"晩愚", tenure:"1962 창업 · 1906–1984" },
+    "조석래": { name:"조석래", title:"명예회장", hanja:"2대", tenure:"1982–2017 재임" },
+    "조현준": { name:"조현준", title:"회장",     hanja:"3대", tenure:"2017– 재임" }
+  };
+  var ORDER = ["조홍제","조석래","조현준"];
+  var TOPICS = ["인재·사람","기술·품질","고객·현장","도전·개척","나눔·사회","소통·팀워크","위기·기회","원칙·판단"];
+
+  /* ---------- 수록 어록 (원문·출처 검증 완료분) ---------- */
+  var BUILTIN = [
+    /* ===== 조홍제 창업회장 ===== */
+    { id:"h1", person:"조홍제", topic:"인재·사람",
+      text:"사람이 일의 성패를 좌우한다. 기업은 곧 사람이다.",
+      year:"", srcShort:"인재 제일주의 · 평생의 좌우명",
+      src:"한국학중앙연구원 디지털함안문화대전 「조홍제」",
+      ctx:"만우 조홍제 회장이 기업가로서 평생 되새긴 인재 제일주의. 군북산업을 세우며 기업가의 길에 들어선 뒤 효성물산을 창업할 때까지, 사람을 회사의 근본으로 삼는 생각은 한결같았습니다." },
+
+    { id:"h2", person:"조홍제", topic:"기술·품질",
+      text:"몸에 지닌 작은 기술이 천만금의 재산보다 낫다.",
+      year:"1976", srcShort:"동양미래대학(1976 설립) 교시",
+      src:"아주경제 「100인100언」 (2016.1.13)",
+      ctx:"1976년 세운 동양미래대학의 교시로 삼은 말. 원문은 중국 고사 ‘적재천만 불여박기재신(積財千萬不如薄技在身)’으로, 천만금의 재산을 쌓아두는 것보다 몸에 익힌 작은 기술 하나가 낫다는 뜻입니다. 조 회장은 이 말대로 기술인력 육성에 힘을 쏟았습니다." },
+
+    { id:"h3", person:"조홍제", topic:"기술·품질",
+      text:"연구소를 세우자. 지금은 물건이 없어서 못 팔지 모르지만, 세월이 흐른 뒤엔 품질 좋은 물건이 아니면 못 파는 세상이 될 것이다. 그때를 대비해서 연구소를 만들어 착실히 준비해나가는 것만이 기업이 오래 살아남을 수 있는 길이다.",
+      year:"1960년대 후반", srcShort:"연구소 설립 준비",
+      src:"아주경제 「100인100언」 (2016.1.13)",
+      ctx:"1950년대부터 선진국 대기업의 공장을 둘러보며 기술의 중요성을 일찍 깨달은 조 회장은 1971년 1월, 안양공장 구내 연구동에서 기술계 사원 15명으로 국내 민간기업 최초의 연구소(동양나일론 기술연구소, 現 효성기술원)를 세웠습니다." },
+
+    { id:"h4", person:"조홍제", topic:"기술·품질",
+      text:"연구소에 투자하는 게 기업 흥망의 ‘보험’이라고 생각하면 될 게 아닌가? … 기업이 연구개발을 하지 않으면 언젠가는 망하기 마련이네. 우리가 그렇게 되어서야 되겠는가?",
+      year:"1971", srcShort:"기술연구소 설립 무렵",
+      src:"아주경제 「100인100언」 (2016.1.13)",
+      ctx:"연구개발 투자에 회의적이던 초대 기술연구소장에게 건넨 답. 보험은 아프지 않고 사고가 나지 않으면 쓸 일이 없지만, 그렇다고 들지 않는 사람은 없다는 비유로 연구소의 존재 이유를 설명했습니다." },
+
+    { id:"h5", person:"조홍제", topic:"도전·개척",
+      text:"나이를 먹었다고 그것을 걱정하며 일을 망설이는 태도는 우리나라 사람들의 병폐입니다. 저는 나이를 잊고 일할 것입니다. 나는 앞으로 사회에 기여도가 큰 기업을 일으켜서 ‘인생을 어떻게 살았는가?’라는 물음에 떳떳하게 대답할 수 있는 그런 인생을 살아갈 생각입니다.",
+      year:"1962", srcShort:"56세 창업 무렵, 만류에 대한 답",
+      src:"효성 공식 블로그 「대한민국을 바꾼 경제거인 〈조홍제처럼〉」 (2013.11.13)",
+      ctx:"모두가 창업하기 어려운 나이라고 만류했을 때의 대답. 조 회장은 56세에 임직원 15명으로 효성물산을 세우고, 10년 만에 재계 5위 안에 드는 기업으로 키웠습니다." },
+
+    { id:"h6", person:"조홍제", topic:"위기·기회",
+      text:"얻는 가운데 잃음이 있고 잃는 가운데 얻음이 있다는 것, 이것을 깨달아 행동하는 것이 현자의 도리인지도 모른다.",
+      year:"1983", srcShort:"자서전 『나의 회고』",
+      src:"조선경제 이한우 「인문경영」 (2026.9.7) 인용",
+      ctx:"1926년 6·10만세운동에 가담했다가 중앙고보에서 퇴학당한 뒤 남긴 회고. 학업을 중단한 일을 ‘차라리 잘됐다’는 심정으로 받아들이고 일본 유학의 길을 택한 대목과 이어집니다." },
+
+    { id:"h7", person:"조홍제", topic:"원칙·판단",
+      text:"오늘날 70년을 살아오는 동안 내가 내리지 않을 수 없었던 수많은 어려운 결단 가운데서도 가장 현명한 결단이 아니었나 싶다. 그런 결단을 내리지 못하고 분배받을 재산에만 연연했더라면 내 독자사업은 시작도 못해보고, 재산은 재산대로 찾지 못한 채 끝나게 되었으리라.",
+      year:"1983", srcShort:"자서전 『나의 회고』 — 삼성 동업 정리",
+      src:"서울신문 「재계 인맥·혼맥 대탐구 — 효성그룹」 (2005.10.4) 인용",
+      ctx:"1960년 무렵 삼성 이병철 회장과의 동업을 정리하고 3억 원을 받는 것으로 매듭지은 일에 대한 회고. 받을 지분을 놓지 않고 다투는 대신 빨리 자기 사업을 시작하는 쪽을 택한 결단이었습니다." },
+
+    { id:"h8", person:"조홍제", topic:"원칙·판단",
+      text:"정확한 판단을 내리는 데 있어 가장 중요한 것이 모든 사상(事象), 즉 그 문제에 어떤 연관을 가진 모든 인소(因素)를 일단 계수(計數)로 환치하거나, 적어도 계수 중심으로 사물의 본질을 파악하는 일이라고 생각하고 또 지금까지도 그렇게 해오고 있다.",
+      year:"1983", srcShort:"자서전 『나의 회고』 — 경영자의 본질",
+      src:"조선경제 이한우 「인문경영」 (2026.9.7) 인용",
+      ctx:"고등수학을 잘했던 자신의 강점을 ‘경영자의 본질’로 본 대목. 사람과 사물을 숫자로 옮겨 보는 습관이 정확한 판단의 바탕이었다고 회고합니다." },
+
+    /* ===== 조석래 명예회장 ===== */
+    { id:"s1", person:"조석래", topic:"나눔·사회",
+      text:"우리 모두의 일터인 효성은 산업을 일으켜 국민경제에 이바지 한다는 산업입국의 정신으로 창업됐다. 산업입국의 정신이란 보다 좋은 제품을 만들어 보다 많은 사람들에게 혜택이 돌아가도록 노력한다라는 정신이다.",
+      year:"1988.12", srcShort:"신입사원 연수 특강",
+      src:"뉴스핌·이투데이, 별세 관련 생전 어록 정리 (2024.3.29 / 효성 제공 자료)",
+      ctx:"만우 조홍제 창업회장이 세운 ‘산업입국’의 정신을 신입사원들에게 풀어 설명한 자리. 효성이 소비재보다 생산재·중간재 산업에서 성장해 온 바탕에 ‘산업활동을 통하여 국가에 봉사한다’는 창업이념이 깔려 있다고 말했습니다." },
+
+    { id:"s2", person:"조석래", topic:"원칙·판단",
+      text:"매사는 완벽한 기초조사와 연구 그리고 검토를 거쳐서 기업의 사회적 책임과 장래를 염두에 둔 입장에서 판단되고 결정돼야 한다. 그러나 일단 결정된 일은 이를 완벽하게 이룰 때까지 과감하게 추진할 것을 요구하는 것이 효성의 업무추진 방식이다.",
+      year:"1988.12", srcShort:"신입사원 연수 특강",
+      src:"뉴스핌·이투데이, 별세 관련 생전 어록 정리 (2024.3.29 / 효성 제공 자료)",
+      ctx:"효성의 일하는 방식을 한 문장으로 정리한 말. 결정 전에는 철저히 따지고, 결정한 뒤에는 끝까지 밀어붙인다는 뜻입니다." },
+
+    { id:"s3", person:"조석래", topic:"고객·현장",
+      text:"우리는 제품 하나 하나의 개발에서부터 생산과 마케팅, 그리고 그와 관련된 서비스는 물론이고, 고객이 미처 느끼지 못한 욕구까지 한발 앞서 발굴하여 이를 채워줌으로써 진정한 의미의 고객만족을 실천해 나가야 한다.",
+      year:"2000.11", srcShort:"창립기념사",
+      src:"뉴스핌·이투데이, 별세 관련 생전 어록 정리 (2024.3.29 / 효성 제공 자료)",
+      ctx:"2000년대 들어 고객만족을 경영의 축으로 세운 창립기념사. 고객이 말하기 전에 알아채는 것이 진짜 만족이라는 뜻입니다." },
+
+    { id:"s4", person:"조석래", topic:"기술·품질",
+      text:"세계 최고의 기술과 최고의 품질을 유지하도록 철저하게 관리해 나가며 연구부문에서는 독자기술을 개발해 경쟁력의 바탕으로 삼아야 한다. 영업 일선에서는 가장먼저 고객에게 달려가 그들의 소리를 듣고 고객의 니즈를 만족시켜갈 수 있어야 한다.",
+      year:"2001.12", srcShort:"올해의 효성인상 시상식",
+      src:"뉴스핌·이투데이, 별세 관련 생전 어록 정리 (2024.3.29 / 효성 제공 자료)",
+      ctx:"기술과 영업 두 축을 동시에 주문한 자리. 연구는 독자기술, 현장은 고객의 소리 — 효성이 스판덱스·타이어코드를 세계 1위로 키운 방식이 여기 담겨 있습니다." },
+
+    { id:"s5", person:"조석래", topic:"도전·개척",
+      text:"도전이란 늘 하던 것을 더 잘하는 것이 아니라 그것을 부수고 새롭게 만드는 자세로 새로운 환경에 적응하도록 스스로를 훈련시키는데 전력을 기울이는 것이다.",
+      year:"2000.11", srcShort:"사내 행사",
+      src:"뉴스핌·이투데이, 별세 관련 생전 어록 정리 (2024.3.29 / 효성 제공 자료)",
+      ctx:"혁신을 ‘개선’이 아니라 ‘부수고 새로 만들기’로 규정한 말. 1997년 혁신경영선포 이후 효성이 강조해 온 도전의 정의입니다." },
+
+    { id:"s6", person:"조석래", topic:"소통·팀워크",
+      text:"‘하나는 전체를 위하여, 전체는 하나를 위하여’라는 말이 있다. 구성원 모두가 ‘너 와 나’라는 개체가 아닌 ‘우리’라는 공동체로서 서로를 믿고 한마음으로 일할 때 회사의 성장과 개인의 발전이 함께 할 수 있다.",
+      year:"2001.1", srcShort:"신년사",
+      src:"뉴스핌·이투데이, 별세 관련 생전 어록 정리 (2024.3.29 / 효성 제공 자료)",
+      ctx:"새 천년 첫 신년사. 개인의 성과와 회사의 성장을 ‘우리’라는 공동체로 묶은 말입니다." },
+
+    { id:"s7", person:"조석래", topic:"고객·현장",
+      text:"고객은 언제나 우리를 가르쳐주는 선생이며, 고객의 소리는 항상 우리가 나아갈 방향을 알려주는 나침반과 같습니다.",
+      year:"2016.11.3", srcShort:"창립 50주년 기념사",
+      src:"효성 공식 블로그 「CEO 레터 — 창립 50주년 기념사」 (2016.11.11)",
+      ctx:"창립 50주년 기념사. 이 자리에서 ‘4차 산업혁명 시대를 선도하는 100년 기업’이 효성의 미래 비전으로 제시됐고, 이어서 ‘고객을 모르면 사업을 할 수 없다’는 마음으로 고객의 소리 하나하나를 받아들이자고 했습니다." },
+
+    { id:"s8", person:"조석래", topic:"기술·품질",
+      text:"경제 발전과 기업의 미래는 원천기술 확보를 위한 기술 개발력에 있다.",
+      year:"", srcShort:"기술경영의 좌우명",
+      src:"효성 공식 블로그 보도자료 (2024.4.1) / 이투데이 (2017.4.10)",
+      ctx:"조석래 명예회장이 평생 강조한 기술경영의 한 줄. 1971년 국내 민간기업 최초의 기술연구소 설립, 스판덱스·탄소섬유·폴리케톤 개발이 모두 이 신념에서 나왔습니다." },
+
+    /* ===== 조현준 회장 ===== */
+    { id:"j1", person:"조현준", topic:"위기·기회",
+      text:"아무리 심각한 위기 속에서도 치밀하게 준비한 사람에게는 반드시 기회가 온다.",
+      year:"2025.1.2", srcShort:"시무식 신년사",
+      src:"뉴시스 (2025.1.2) / 파이낸셜뉴스",
+      ctx:"2025년 시무식. ‘절체절명의 위기’, ‘살얼음판’이라 표현한 해에 던진 말로, 온 힘을 모아 위기를 전화위복의 계기로 만들자고 했습니다." },
+
+    { id:"j2", person:"조현준", topic:"위기·기회",
+      text:"위기의 ‘위’자는 위험을 뜻하지만, ‘기’자는 또다른 기회를 뜻합니다. 그러나 기회는 준비되지 않은 자에게는 오지 않습니다.",
+      year:"2021.1.1", srcShort:"신년사 (전문)",
+      src:"뉴시스 (2021.1.1) / 파이낸셜뉴스",
+      ctx:"코로나19 팬데믹 한복판의 신년사. AI가 세계질서를 만드는 시대로의 전환을 ‘싱귤래리티’라 부르며 준비를 주문했고, 이어 ‘가만 있으면 위기의 파고에 침몰할 뿐’이라고 했습니다." },
+
+    { id:"j3", person:"조현준", topic:"고객·현장",
+      text:"고객의 목소리에 답이 있고, 가야할 길이 있습니다. 이를 소홀히하고 움직이지 않으면 결국 시장에서 사라지는 회사가 됩니다.",
+      year:"2021.1.1", srcShort:"신년사 — VOC 경영",
+      src:"뉴시스 (2021.1.1) / 파이낸셜뉴스",
+      ctx:"고객의 소리(VOC) 경영을 강조한 대목. 같은 신년사에서 ‘경쟁자보다 더 많이 듣고 더 빨리 행동합시다’라고 덧붙였습니다." },
+
+    { id:"j4", person:"조현준", topic:"고객·현장",
+      text:"고객 몰입 경영이란 고객 만족을 넘어 고객 행복을 추구하는 ‘고객 최우선주의’ 실천입니다.",
+      year:"2023.1.1", srcShort:"신년사 — 고객 몰입 경영 선포",
+      src:"연합뉴스 (2023.1.1)",
+      ctx:"2023년 신년사에서 ‘고객 몰입(Customer Obsession) 경영’을 선포하며. 글로벌 기업이 먼저 쓴 개념이지만, 국내 산업계에서 이를 공식 선포한 것은 조 회장이 처음이라고 효성은 설명했습니다." },
+
+    { id:"j5", person:"조현준", topic:"도전·개척",
+      text:"우리는 성공보다 실패를 통해 더 많이 성장한다. 실패를 두려워하지 않고 끊임없이 도전할 때, 비로소 진정한 성공을 맛볼 수 있다.",
+      year:"2024.1.2", srcShort:"신년하례식 — 책임경영",
+      src:"효성 공식 블로그 보도자료 (2024.1.2)",
+      ctx:"‘백 번, 천 번, 만 번 도전하는 책임경영’을 주문한 자리. 하기로 한 일은 반드시 이루어 내고 결과에 책임지는 문화를 강조했습니다." },
+
+    { id:"j6", person:"조현준", topic:"소통·팀워크",
+      text:"끝까지 포기하지 않는 불굴의 투지, 팀 승리를 위한 자기희생, 승리를 향한 솔직한 소통이 진정한 팀 스피리트",
+      year:"2026.1.1", srcShort:"신년사 — 창립 60주년",
+      src:"효성 공식 블로그 보도자료 (2026.1.21) / 효성TV 신년사 영상",
+      ctx:"2025년 월드시리즈에서 우승한 LA 다저스의 사례로 ‘팀 스피리트’를 설명한 신년사. 창립 60주년을 앞두고 ‘백년효성’을 만드는 가장 중요한 가치로 제시했습니다." },
+
+    { id:"j7", person:"조현준", topic:"도전·개척",
+      text:"중요한 것은 상황이 아니라 태도입니다. 절대 포기하지 않고 이길 수 있다는 자신감과 끝까지 싸우겠다는 긍정적인 마음, 위기 속에서도 준비를 멈추지 않는 자세가 결국 기회를 만들고 결과를 바꿉니다.",
+      year:"2026.1.1", srcShort:"신년사 — 다저스의 교훈",
+      src:"효성TV 2026년 신년사 영상 / 효성 공식 블로그",
+      ctx:"같은 신년사에서 다저스의 역전극을 설명하며. ‘승리는 혼자가 아니라 함께 만들어진다’는 문장으로 이어집니다." },
+
+    { id:"j8", person:"조현준", topic:"원칙·판단",
+      text:"현금 흐름은 어떠한 불확실성 속에서도 유일하게 통제 가능한 영역이며, 위기가 닥쳤을 때 선택지를 만들어 주는 마지막 안전 장치입니다.",
+      year:"2026.1.1", srcShort:"신년사 — ‘Cash flow comes first’",
+      src:"효성TV 2026년 신년사 영상 / 효성 공식 블로그",
+      ctx:"금리·환율·원자재·지정학 변수를 예측할 수 없는 해에 세운 세 가지 경영원칙의 출발점. ‘현금 흐름 중심의 경영은 보수적인 선택이 아니라 불확실한 시대를 살아남기 위한 가장 현실적인 전략’이라고 했습니다." }
+  ];
+
+  /* ---------- 저장소 ---------- */
+  var FAV_PREFIX = "hyosung_quote_fav_";
+  var CUSTOM_PREFIX = "hyosung_quote_custom_";
+
+  function lsGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+  function lsSet(k,v){ try{ localStorage.setItem(k,v); return true; }catch(e){ return false; } }
+  function lsDel(k){ try{ localStorage.removeItem(k); }catch(e){} }
+
+  function loadCustom(){
+    var out=[];
+    try{
+      for(var i=0;i<localStorage.length;i++){
+        var k = localStorage.key(i);
+        if(!k || k.indexOf(CUSTOM_PREFIX)!==0) continue;
+        var raw = localStorage.getItem(k);
+        if(!raw) continue;
+        try{
+          var o = JSON.parse(raw);
+          if(o && typeof o.text==="string" && o.text.trim()){
+            out.push({
+              id: o.id || k.slice(CUSTOM_PREFIX.length),
+              person: PEOPLE[o.person] ? o.person : "조현준",
+              topic: (o.topic && o.topic.trim()) ? o.topic.trim() : "기타",
+              text: o.text,
+              year: o.year || "",
+              srcShort: o.meta || "직접 추가",
+              src: o.meta || "",
+              ctx: "",
+              custom: true,
+              ts: o.ts || 0
+            });
+          }
+        }catch(e2){ /* 깨진 값은 건너뜀 */ }
+      }
+    }catch(e){}
+    out.sort(function(a,b){ return (b.ts||0)-(a.ts||0); });
+    return out;
+  }
+
+  function allQuotes(){
+    return BUILTIN.concat(loadCustom());
+  }
+  function isFav(id){ return lsGet(FAV_PREFIX+id)==="1"; }
+  function setFav(id,on){ if(on){ lsSet(FAV_PREFIX+id,"1"); } else { lsDel(FAV_PREFIX+id); } }
+
+  /* ---------- 상태 ---------- */
+  var state = { person:"all", topic:"all", q:"", favOnly:false, view:"list" };
+
+  /* ---------- DOM ---------- */
+  var $ = function(id){ return document.getElementById(id); };
+  var listEl = $("list"), qEl = $("q"), toastEl = $("toast"), toastTimer=null;
+
+  function esc(s){
+    return String(s==null?"":s)
+      .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+      .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+  }
+  function pad2(n){ return (n<10?"0":"")+n; }
+
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 1900);
+  }
+
+  function copyText(text){
+    var finish = function(){ toast("복사했어요"); };
+    /* 1) 탭 제스처 안에서 바로 되는 방식부터 */
+    if(execCopy(text)){ finish(); return; }
+    /* 2) 앱 밖(웹 보기 링크 등)에서는 클립보드 API */
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(finish, function(){ openCopySheet(text); });
+      return;
+    }
+    /* 3) 둘 다 안 되면 직접 선택해 복사하는 시트 */
+    openCopySheet(text);
+  }
+  /* 클립보드 API가 먹히지 않는 화면(앱 내 화면)을 위한 2단계 */
+  function execCopy(text){
+    var ok = false;
+    try{
+      var ta=document.createElement("textarea");
+      ta.value=text;
+      ta.setAttribute("readonly","");
+      ta.style.position="fixed"; ta.style.left="0"; ta.style.top="0";
+      ta.style.width="1px"; ta.style.height="1px"; ta.style.fontSize="16px";
+      ta.style.opacity="0.02"; ta.style.border="0";
+      document.body.appendChild(ta);
+      ta.focus(); ta.select();
+      try{ ta.setSelectionRange(0, ta.value.length); }catch(e){}
+      ok = document.execCommand("copy") === true;
+      document.body.removeChild(ta);
+    }catch(e){ ok = false; }
+    return ok;
+  }
+  function openCopySheet(text){
+    var area = $("copyArea");
+    area.textContent = text;
+    $("copySheet").removeAttribute("hidden");
+    selectArea();
+  }
+  function selectArea(){
+    try{
+      var area = $("copyArea");
+      var range = document.createRange();
+      range.selectNodeContents(area);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    }catch(e){}
+  }
+  function closeCopySheet(){ $("copySheet").setAttribute("hidden",""); }
+  $("copyClose").addEventListener("click", closeCopySheet);
+  $("copySelectAll").addEventListener("click", function(){ selectArea(); toast("전체를 선택했어요. 길게 눌러 복사하세요"); });
+  $("copySheet").addEventListener("click", function(e){
+    if(e.target === this) closeCopySheet();
+  });
+  function quoteForCopy(q){
+    var p = PEOPLE[q.person] || {name:q.person,title:""};
+    var line = (p.name||"") + (p.title ? " 효성 "+p.title : "");
+    var tail = [line];
+    if(q.year) tail.push(q.year);
+    else if(q.srcShort) tail.push(q.srcShort);
+    return "“"+q.text+"”\n— "+tail.filter(Boolean).join(", ");
+  }
+
+  /* ---------- 스포트라이트 ---------- */
+  var spotCursor = 0;
+  function dayIndex(n){
+    var d = new Date();
+    var start = new Date(d.getFullYear(),0,1);
+    var doy = Math.floor((d - start)/86400000);
+    return (doy % n + n) % n;
+  }
+  function currentSpotPool(){
+    var all = allQuotes();
+    return all.length ? all : BUILTIN;
+  }
+  function renderSpot(reset){
+    var pool = currentSpotPool();
+    if(reset) spotCursor = dayIndex(pool.length);
+    var q = pool[spotCursor % pool.length];
+    var p = PEOPLE[q.person] || {name:q.person,title:""};
+    $("spotQuote").textContent = q.text;
+    $("spotWho").textContent = p.name + (p.title ? " " + p.title : "");
+    $("spotYear").textContent = q.year || q.srcShort || "";
+    $("spotTopic").textContent = q.topic || "";
+    var idx = (spotCursor % pool.length) + 1;
+    $("spotIndex").textContent = pad2(idx) + " / " + pad2(pool.length);
+    $("spot").dataset.id = q.id;
+  }
+
+  /* ---------- 필터 UI ---------- */
+  function renderTabs(){
+    var items = allQuotes();
+    var counts = { all: items.length };
+    ORDER.forEach(function(p){ counts[p] = 0; });
+    items.forEach(function(q){ counts[q.person] = (counts[q.person]||0)+1; });
+
+    var html = '<button type="button" data-person="all" aria-pressed="'+(state.person==="all")+'">전체<span class="cnt mono">'+counts.all+'</span></button>';
+    ORDER.forEach(function(p){
+      html += '<button type="button" data-person="'+esc(p)+'" aria-pressed="'+(state.person===p)+'">'+esc(p)+'<span class="cnt mono">'+(counts[p]||0)+'</span></button>';
+    });
+    $("personTabs").innerHTML = html;
+
+    var used = {};
+    items.forEach(function(q){ used[q.topic] = (used[q.topic]||0)+1; });
+    var topics = TOPICS.filter(function(t){ return used[t]; });
+    Object.keys(used).forEach(function(t){ if(TOPICS.indexOf(t)===-1) topics.push(t); });
+
+    var th = '<button type="button" data-topic="all" aria-pressed="'+(state.topic==="all")+'">주제 전체</button>';
+    topics.forEach(function(t){
+      th += '<button type="button" data-topic="'+esc(t)+'" aria-pressed="'+(state.topic===t)+'">'+esc(t)+'</button>';
+    });
+    $("topicChips").innerHTML = th;
+  }
+
+  /* ---------- 목록 렌더 ---------- */
+  function matches(q){
+    var needle = state.q.trim().toLowerCase();
+    if(!needle) return true;
+    var p = PEOPLE[q.person] || {};
+    var hay = [q.text, q.person, p.title, p.tenure, p.hanja, q.topic, q.year, q.srcShort, q.src, q.ctx].join(" ").toLowerCase();
+    return needle.split(/\s+/).every(function(w){ return hay.indexOf(w)!==-1; });
+  }
+
+  function cardHTML(q, n){
+    var p = PEOPLE[q.person] || {name:q.person,title:""};
+    var fav = isFav(q.id);
+    var out = '';
+    out += '<article class="card" data-id="'+esc(q.id)+'"'+(q.custom?' data-owned="1"':'')+'>';
+    out +=   '<div class="card-top">';
+    out +=     '<span class="num mono">'+pad2(n)+'</span>';
+    out +=     '<span class="badge">'+esc(p.name)+(p.title?' <i>'+esc(p.title)+'</i>':'')+'</span>';
+    out +=     '<span class="tag-min">'+esc(q.topic||"")+'</span>';
+    out +=     (q.custom?'<span class="own-mark">내 기록</span>':'');
+    out +=     '<span class="spacer"></span>';
+    out +=     '<button type="button" class="star" data-act="fav" aria-pressed="'+(fav?'true':'false')+'" aria-label="즐겨찾기">'+(fav?'★':'☆')+'</button>';
+    out +=   '</div>';
+    out +=   '<blockquote>'+esc(q.text)+'</blockquote>';
+    out +=   '<p class="src-line">'+(q.year?'<span class="yr mono">'+esc(q.year)+'</span>':'')+esc(q.srcShort||q.src||"")+'</p>';
+    out +=   '<div class="card-actions">';
+    out +=     '<button type="button" data-act="ctx">출처·맥락 ▾</button>';
+    out +=     '<span class="grow"></span>';
+    out +=     '<button type="button" data-act="copy">복사</button>';
+    if(q.custom) out += '<button type="button" data-act="del" class="del">삭제</button>';
+    out +=   '</div>';
+    out +=   '<div class="ctx" hidden><p>'+esc(q.ctx||"직접 추가한 어록입니다.")+'</p>'+
+             (q.src?'<p class="srcfull">출처 · '+esc(q.src)+'</p>':'')+'</div>';
+    out += '</article>';
+    return out;
+  }
+
+  function renderList(){
+    var items = allQuotes();
+    if(state.topic!=="all" && !items.some(function(q){ return q.topic===state.topic; })) state.topic = "all";
+    var filtered = items.filter(function(q){
+      if(state.person!=="all" && q.person!==state.person) return false;
+      if(state.topic!=="all" && q.topic!==state.topic) return false;
+      if(state.favOnly && !isFav(q.id)) return false;
+      return matches(q);
+    });
+
+    var html = "";
+    var n = 0;
+    if(state.person==="all"){
+      ORDER.forEach(function(p){
+        var group = filtered.filter(function(q){ return q.person===p; });
+        if(!group.length) return;
+        var meta = PEOPLE[p];
+        html += '<div class="group-head"><span class="gh-name">'+esc(meta.name)+' '+esc(meta.title)+'</span>'+
+                '<span class="gh-info">'+esc(meta.tenure)+'</span><span class="gh-rule"></span></div>';
+        group.forEach(function(q){ n++; html += cardHTML(q, n); });
+      });
+    }else{
+      filtered.forEach(function(q){ n++; html += cardHTML(q, n); });
+    }
+
+    if(!n){
+      html = '<div class="empty"><span class="big">'+(state.favOnly?'즐겨찾기가 비어 있어요':'맞는 어록이 없어요')+'</span>'+
+             (state.favOnly
+                ? '어록 카드의 ☆를 눌러 두면 여기에 모입니다.'
+                : '검색어나 필터를 바꿔 보세요.<br><button type="button" id="resetFilters" style="margin-top:12px">필터 초기화</button>')+
+             '</div>';
+    }
+    listEl.innerHTML = html;
+
+    $("tallyLeft").innerHTML = (state.favOnly?'즐겨찾기 ':'아카이브 ')+'<b>'+n+'</b>개'+
+      (state.topic!=="all"?' · '+esc(state.topic):'');
+    var customCount = items.filter(function(q){ return q.custom; }).length;
+    $("tallyRight").textContent = "전체 " + pad2(items.length) + " · 내 기록 " + pad2(customCount);
+
+    var rf = $("resetFilters");
+    if(rf) rf.addEventListener("click", function(){ state.q=""; qEl.value=""; state.topic="all"; state.person="all"; renderTabs(); renderList(); });
+  }
+
+  function renderAll(){
+    renderTabs();
+    renderList();
+  }
+
+  /* ---------- 이벤트: 필터 ---------- */
+  $("personTabs").addEventListener("click", function(e){
+    var b = e.target.closest("button[data-person]");
+    if(!b) return;
+    state.person = b.getAttribute("data-person");
+    renderAll();
+  });
+  $("topicChips").addEventListener("click", function(e){
+    var b = e.target.closest("button[data-topic]");
+    if(!b) return;
+    state.topic = b.getAttribute("data-topic");
+    renderAll();
+  });
+  qEl.addEventListener("input", function(){ state.q = qEl.value; renderList(); });
+
+  /* ---------- 이벤트: 카드 ---------- */
+  listEl.addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-act]");
+    if(!btn) return;
+    var card = e.target.closest(".card");
+    if(!card) return;
+    var id = card.getAttribute("data-id");
+    var q = allQuotes().filter(function(x){ return x.id===id; })[0];
+    if(!q) return;
+    var act = btn.getAttribute("data-act");
+
+    if(act==="fav"){
+      var on = !isFav(id);
+      setFav(id, on);
+      btn.setAttribute("aria-pressed", on?"true":"false");
+      btn.textContent = on?"★":"☆";
+      toast(on?"즐겨찾기에 담았어요":"즐겨찾기에서 뺐어요");
+      if(state.favOnly) renderList();
+      return;
+    }
+    if(act==="copy"){ copyText(quoteForCopy(q)); return; }
+    if(act==="ctx"){
+      var box = card.querySelector(".ctx");
+      var open = box.hasAttribute("hidden");
+      if(open){ box.removeAttribute("hidden"); btn.textContent="출처·맥락 ▴"; }
+      else { box.setAttribute("hidden",""); btn.textContent="출처·맥락 ▾"; }
+      return;
+    }
+    if(act==="del"){
+      var actions = card.querySelector(".card-actions");
+      if(!actions) return;
+      var row = document.createElement("div");
+      row.className = "confirm-row";
+      row.innerHTML = '<span class="msg">이 어록을 삭제할까요?</span>'+
+                      '<button type="button" data-confirm="no">취소</button>'+
+                      '<button type="button" data-confirm="yes" class="yes">삭제</button>';
+      actions.replaceWith(row);
+      return;
+    }
+  });
+
+  listEl.addEventListener("click", function(e){
+    var b = e.target.closest("button[data-confirm]");
+    if(!b) return;
+    var card = e.target.closest(".card");
+    if(!card) return;
+    var id = card.getAttribute("data-id");
+    if(b.getAttribute("data-confirm")==="no"){ renderList(); return; }
+    lsDel(CUSTOM_PREFIX+id);
+    lsDel(FAV_PREFIX+id);
+    renderAll(); renderSpot(false);
+    toast("삭제했어요");
+  });
+
+  /* ---------- 스포트라이트 이벤트 ---------- */
+  $("spotNext").addEventListener("click", function(){
+    spotCursor = (spotCursor + 1) % currentSpotPool().length;
+    renderSpot(false);
+    var el = $("spot");
+    el.style.opacity = "0";
+    requestAnimationFrame(function(){ el.style.transition="opacity .18s ease"; el.style.opacity="1"; });
+  });
+  $("spotCopy").addEventListener("click", function(){
+    var id = $("spot").dataset.id;
+    var q = allQuotes().filter(function(x){ return x.id===id; })[0];
+    if(q) copyText(quoteForCopy(q));
+  });
+
+  /* ---------- 화면 전환 ---------- */
+  function setView(v){
+    state.view = v;
+    $("view-list").hidden = (v==="add");
+    $("view-add").hidden  = (v!=="add");
+    $("tabArchive").setAttribute("aria-current", v==="archive" ? "true":"false");
+    $("tabFav").setAttribute("aria-current", v==="fav" ? "true":"false");
+    $("tabAdd").setAttribute("aria-current", v==="add" ? "true":"false");
+    if(v==="archive" && state.favOnly){ state.favOnly=false; renderList(); }
+    if(v==="fav"){ state.favOnly=true; renderList(); }
+    window.scrollTo({ top:0, behavior:"auto" });
+  }
+  $("tabArchive").addEventListener("click", function(){ setView("archive"); });
+  $("tabFav").addEventListener("click", function(){ setView("fav"); });
+  $("tabAdd").addEventListener("click", function(){ setView("add"); });
+
+  /* ---------- 추가 폼 ---------- */
+  var f = { person:null, topic:null };
+  var topicRow = $("fTopic");
+  var topicHTML = TOPICS.map(function(t){ return '<button type="button" data-topic="'+esc(t)+'" aria-pressed="false">'+esc(t)+'</button>'; }).join("");
+  topicHTML += '<button type="button" data-topic="기타" aria-pressed="false">기타</button>';
+  topicRow.innerHTML = topicHTML;
+
+  $("fPerson").addEventListener("click", function(e){
+    var b = e.target.closest("button[data-person]");
+    if(!b) return;
+    f.person = b.getAttribute("data-person");
+    Array.prototype.forEach.call(this.querySelectorAll("button"), function(x){
+      x.setAttribute("aria-pressed", x===b ? "true":"false");
+    });
+    $("fieldPerson").classList.remove("bad");
+  });
+  topicRow.addEventListener("click", function(e){
+    var b = e.target.closest("button[data-topic]");
+    if(!b) return;
+    var t = b.getAttribute("data-topic");
+    if(f.topic === t){ f.topic = null; b.setAttribute("aria-pressed","false"); return; }
+    f.topic = t;
+    Array.prototype.forEach.call(this.querySelectorAll("button"), function(x){
+      x.setAttribute("aria-pressed", x===b ? "true":"false");
+    });
+  });
+  $("fText").addEventListener("input", function(){ $("fieldText").classList.remove("bad"); });
+
+  $("fSave").addEventListener("click", function(){
+    var text = $("fText").value.trim();
+    var meta = $("fMeta").value.trim();
+    var ok = true;
+    if(!f.person){ $("fieldPerson").classList.add("bad"); ok = false; }
+    if(text.length < 2){ $("fieldText").classList.add("bad"); ok = false; }
+    if(!ok) return;
+
+    var id = "c" + Date.now().toString(36) + Math.floor(Math.random()*900+100).toString(36);
+    var rec = {
+      id: id,
+      person: f.person,
+      topic: f.topic || "기타",
+      text: text,
+      meta: meta,
+      year: "",
+      ts: Date.now()
+    };
+    if(!lsSet(CUSTOM_PREFIX+id, JSON.stringify(rec))){
+      toast("저장 공간이 부족해 저장하지 못했어요");
+      return;
+    }
+
+    // 폼 초기화
+    $("fText").value = ""; $("fMeta").value = "";
+    f.person = null; f.topic = null;
+    Array.prototype.forEach.call($("fPerson").querySelectorAll("button"), function(x){ x.setAttribute("aria-pressed","false"); });
+    Array.prototype.forEach.call(topicRow.querySelectorAll("button"), function(x){ x.setAttribute("aria-pressed","false"); });
+
+    // 그 인물의 어록으로 이동해 보여주기
+    state.person = rec.person;
+    state.topic = "all";
+    state.q = ""; qEl.value = "";
+    setView("archive");
+    renderAll();
+    var el = listEl.querySelector('.card[data-id="'+id+'"]');
+    if(el){
+      el.scrollIntoView({ block:"center" });
+      el.classList.add("flash");
+      setTimeout(function(){ el.classList.remove("flash"); }, 2000);
+    }
+    toast("어록을 저장했어요");
+  });
+
+  /* ---------- 시작 ---------- */
+  renderSpot(true);
+  renderAll();
+})();
+</script>
+</body>
+</html>
